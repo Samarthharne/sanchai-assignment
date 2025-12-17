@@ -1,0 +1,48 @@
+:root {
+  --bg-gradient: linear-gradient(180deg, #3B2D5F, #6B4EFF);
+  --bg-dark: #1F1B2E;
+  --card-bg: rgba(255, 255, 255, 0.08);
+  --card-border: rgba(255, 255, 255, 0.12);
+  --glass-blur: blur(14px);
+  --primary: #6C63FF;
+  --accent: #8B5CF6;
+  --text-main: #FFFFFF;
+  --text-secondary: #C7C7D9;
+  --text-muted: #9CA3AF;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --rain: #60A5FA;
+  --sun: #FACC15;
+  --cloud: #CBD5E1;
+  --storm: #A78BFA;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--text-main);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
